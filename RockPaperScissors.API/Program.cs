@@ -1,10 +1,15 @@
+using RockPaperScissors.API.Services;
+
 var builder = WebApplication.CreateBuilder(args);
 
-// Add services to the container.
+// register setvices
 builder.Services.AddControllers();
 
-var app = builder.Build();
+builder.Services.AddSingleton<IGameService, GameService>();
+builder.Services.AddSingleton<IHmacService, HmacService>();
+builder.Services.AddSingleton<IMoveNameGenerator, MoveNameGenerator>();
 
+var app = builder.Build();
 
 app.UseHttpsRedirection();
 app.UseAuthorization();
