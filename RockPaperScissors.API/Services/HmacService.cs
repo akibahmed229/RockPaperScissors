@@ -1,4 +1,3 @@
-using System.Runtime.Serialization.Formatters;
 using System.Security.Cryptography;
 using System.Text;
 using RockPaperScissors.API.Models;
@@ -112,4 +111,3 @@ public class HmacService : IHmacService
         return Encoding.UTF8.GetBytes(payload.ToString());
     }
 }
-

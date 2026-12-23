@@ -8,6 +8,7 @@ builder.Services.AddControllers();
 builder.Services.AddSingleton<IGameService, GameService>();
 builder.Services.AddSingleton<IHmacService, HmacService>();
 builder.Services.AddSingleton<IMoveNameGenerator, MoveNameGenerator>();
+builder.Services.AddSingleton<GameRoundStore>();
 
 var app = builder.Build();
 
